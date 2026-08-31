@@ -15,8 +15,8 @@
     "clean": "rimraf dist .turbo"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.98.0",
-    "zod": "^4.4.3"
+    "@anthropic-ai/sdk": "^0.122.0",
+    "zod": "^4.5.1"
   },
   "devDependencies": {
     "rimraf": "^6.0.0",
